@@ -10,6 +10,13 @@ This guide makes the following expectations:
 * The user is completely new to 3D printing and modelling.
 
 [First Time Setup](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
-[Enhancements and Upgrades](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
-[3D Modeling for beginners](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
-[Getting models from others and participating in the community](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
+
+[Enhancements and Upgrades](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/Enhancements-and-Upgrades)
+
+[Printing Materials](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/Printing-Materials)
+
+[3D Modeling for beginners](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/3D-Modeling-for-beginners)
+
+[Getting models from others and participating in the community](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/Getting-models-from-others-and-participating-in-the-community)
+
+[Troubleshooting and common problems](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/Troubleshooting-and-common-problems)
