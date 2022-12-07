@@ -9,7 +9,7 @@ This guide makes the following expectations:
 * The user is reasonable familiar with mechanical tools and descriptions. If you following the included build instructions to complete your printer, you should be good here.
 * The user is completely new to 3D printing and modelling.
 
-Setups:
+First Time Setup
 * Printer profile for Cura, others?
 * adjust the auto leveling sensor
 * level bed manually
