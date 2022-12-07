@@ -9,18 +9,7 @@ This guide makes the following expectations:
 * The user is reasonable familiar with mechanical tools and descriptions. If you following the included build instructions to complete your printer, you should be good here.
 * The user is completely new to 3D printing and modelling.
 
-First Time Setup
-* Printer profile for Cura, others?
-* adjust the auto leveling sensor
-* level bed manually
-
-Enhancements:
-* Octo Pi
-
-3D Modeling:
-* Tinkercad
-* Freecad
-
-Good Community Member
-* Thingiverse
-* Printables
+[First Time Setup](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
+[Enhancements and Upgrades](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
+[3D Modeling for beginners](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
+[Getting models from others and participating in the community](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
