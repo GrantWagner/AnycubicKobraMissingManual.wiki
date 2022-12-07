@@ -1,0 +1,11 @@
+# PLA
+TODO
+
+# ABS
+TODO
+
+# PETG
+TODO
+
+# Nylon
+TODO
