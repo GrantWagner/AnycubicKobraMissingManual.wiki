@@ -1,5 +1,5 @@
 # Setting up Cura
-Cura is a software tool that takes models, and "slices" them into machine instructions. It can be downloaded from [here.](https://ultimaker.com/software/ultimaker-cura). When you first set it up, you will need to give it the settings for your printer. Do not assume that any existing profile is sufficient. Here are my settings:
+Cura is a software tool that takes models, and "slices" them into machine instructions. It can be downloaded from [here](https://ultimaker.com/software/ultimaker-cura). When you first set it up, you will need to give it the settings for your printer. Do not assume that any existing profile is sufficient. Here are my settings:
 
 ![Cura Settings](https://user-images.githubusercontent.com/9039996/206342830-89655c8a-f825-447e-b959-db90c4464ae5.png)
 
@@ -49,9 +49,11 @@ Most likely, the auto leveling bed sensor is out of alignment on your new printe
 7. Run the auto leveling program.
 
 # Manually Set the Z Axis
-1. Load this file into Cura, slice it, and save the gcode to disk on your micro sd card.
+1. Load [this file](https://github.com/GrantWagner/AnycubicKobraMissingManual/blob/main/Leveling%20Test.stl) into Cura, slice it, and save the gcode to disk on your micro sd card.
+2. If not already done, load filament into your printer.
 2. Insert card into printer, and attempt to print.
-3. While it is
+3. While it is actively printing, alter the Z offset on the main screen, until the print looks even, at least in the center pad. Let the print finish, bed cool, and remove the pieces. Repeat until you have a good result. Note that even though the center is even and smooth, the edges may not be. ![Test Print](https://user-images.githubusercontent.com/9039996/206352683-fc031e8b-0621-4121-8443-d8e98aa91c4c.jpg)
+4. If the edges are still looking either thin (right side in that photo) or globby (left side), then follow the steps to manually level the bed below.
 
 # Manually level bed
 TODO
