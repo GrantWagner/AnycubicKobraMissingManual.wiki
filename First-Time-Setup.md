@@ -49,12 +49,17 @@ Most likely, the auto leveling bed sensor is out of alignment on your new printe
 7. Run the auto leveling program.
 
 # Manually Set the Z Axis
-1. Load [this file](https://github.com/GrantWagner/AnycubicKobraMissingManual/blob/main/Leveling%20Test.stl) into Cura, slice it, and save the gcode to disk on your micro sd card.
+1. Load [this file](https://github.com/GrantWagner/AnycubicKobraMissingManual/blob/main/Leveling%20Test.stl) into Cura, slice it, and save the gcode to disk on your microsd card.
 2. If not already done, load filament into your printer.
 2. Insert card into printer, and attempt to print.
-3. While it is actively printing, alter the Z offset on the main screen, until the print looks even, at least in the center pad. Let the print finish, bed cool, and remove the pieces. Repeat until you have a good result. Note that even though the center is even and smooth, the edges may not be. ![Test Print](https://user-images.githubusercontent.com/9039996/206352683-fc031e8b-0621-4121-8443-d8e98aa91c4c.jpg)
+3. While it is actively printing, alter the Z offset on the main screen, until the print looks even, at least in the center pad. Let the print finish, bed cool, and remove the pieces. Repeat until you have a good result. Note that even though the center is even and smooth, the edges may not be. For example, I ended up at about -1.1mm ![Test Print](https://user-images.githubusercontent.com/9039996/206352683-fc031e8b-0621-4121-8443-d8e98aa91c4c.jpg)
 4. If the edges are still looking either thin (right side in that photo) or globby (left side), then follow the steps to manually level the bed below.
 
 # Manually level bed
-TODO
-
+These steps will fill in where the auto leveling fails. Make sure you have manually set the Z Axis above, and at least the center of your bed is reasonable dialed in.
+1. [Load slice and print] one or two copies of these single layer washers.(https://github.com/GrantWagner/AnycubicKobraMissingManual/blob/main/Single%20Layer%20Bed%20Washers.stl)
+2. Remove the PEI print surface from the bed by simply pulling up.
+3. Using a hex wrench, remove the 4 screws holding the plate on the gantry. Be careful as there are spacers between the bed and frame, and you don't want to lose them. Lift the build plate out of the way. ![Removing the bed](https://user-images.githubusercontent.com/9039996/206359884-01ae5e39-62b1-40c4-b749-33efe8dd46c9.jpg)
+4. In the low corner, drive a screw partially through the bracket from the bottom, with the threads up. Use this to guide 2 or 3 of the printed washers over the whole, and then tamp down with the spacer. It's important than the washers are against the bracket, and not the heated build plate. ![Adding washers](https://user-images.githubusercontent.com/9039996/206359967-14d477f3-bb38-4bfb-88f8-149767de81f2.jpg)
+5. Reposition the build plate, and drive the screws in two other corners for support. Then insert the 3rd screw into the place with the washers until it butts up against the original upside down screw. Carefully remove the lower screw while simultaneously driving in the upper screw. With a bit of luck, it will find it's threads as the lower one falls out.
+6. Follow the instructions on setting the Z Axis above again. Repeat these steps as necessary, adding washers to low corners or removing them from high corners until all the squares in the leveling test print are uniform.
