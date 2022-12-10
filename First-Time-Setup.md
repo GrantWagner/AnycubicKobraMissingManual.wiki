@@ -33,7 +33,7 @@ G92 E1
 G1 E-1 F300
 
 G28 X0  ; home x axis
-G1 Y200 ; extend bed forward
+G1 Y200 F5000.0; extend bed forward
 M84 ; program done
 ;End of Custom End Code
 ```
