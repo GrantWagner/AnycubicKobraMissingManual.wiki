@@ -1,5 +1,4 @@
-# TODO:
-Point readme here.
+> :warning: **I am not an expert**: I'm a begineer to 3D printing. While I hope you, my dear reader, may find this useful, I don't claim to know everything. This is my personal experiences, collected research.
 
 ## Expectations
 This guide makes the following expectations:
@@ -9,6 +8,7 @@ This guide makes the following expectations:
 * The user is reasonable familiar with mechanical tools and descriptions. If you following the included build instructions to complete your printer, you should be good here.
 * The user is completely new to 3D printing and modelling.
 
+## Major Topics
 [First Time Setup](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/First-Time-Setup)
 
 [Enhancements and Upgrades](https://github.com/GrantWagner/AnycubicKobraMissingManual/wiki/Enhancements-and-Upgrades)
