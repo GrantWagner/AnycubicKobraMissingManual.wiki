@@ -1,4 +1,4 @@
-> :warning: **I am not an expert**: I'm a begineer to 3D printing. While I hope you, my dear reader, may find this useful, I don't claim to know everything. This is my personal experiences, collected research.
+> :warning: **I am not an expert**: I'm a beginner to 3D printing. While I hope you, my dear reader, may find this useful, I don't claim to know everything. This is my personal experiences, collected research, and investigations. Please proceed with caution. I can't be held responsible.
 
 ## Expectations
 This guide makes the following expectations:
