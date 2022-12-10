@@ -70,8 +70,12 @@ These steps will fill in where the auto leveling fails. Make sure you have manua
 ![After 4 passes](https://user-images.githubusercontent.com/9039996/206871271-870336fe-6b57-427f-8179-96cf1ae61b9e.jpg)
 
 My final settings:
-| 3 washers | 1 washer  | 
-| 5 washers | 2 washers |
+
+| left side | right side |
+| --------- | ---------- |
+| 3 washers | 1 washer   | 
+| 5 washers | 2 washers  |
+
 Z offset: -0.92
 
 
