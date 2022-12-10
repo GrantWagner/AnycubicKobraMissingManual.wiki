@@ -59,9 +59,19 @@ Most likely, the auto leveling bed sensor is out of alignment on your new printe
 These steps will fill in where the auto leveling fails. Make sure you have manually set the Z Axis above, and at least the center of your bed is reasonable dialed in.
 1. [Load slice and print] one or two copies of these single layer washers.(https://github.com/GrantWagner/AnycubicKobraMissingManual/blob/main/Single%20Layer%20Bed%20Washers.stl)
 2. Remove the PEI print surface from the bed by simply pulling up.
-3. Using a hex wrench, remove the 4 screws holding the plate on the gantry. Be careful as there are spacers between the bed and frame, and you don't want to lose them. Lift the build plate out of the way. ![Removing the bed](https://user-images.githubusercontent.com/9039996/206359884-01ae5e39-62b1-40c4-b749-33efe8dd46c9.jpg)
-4. In the low corner, drive a screw partially through the bracket from the bottom, with the threads up. Use this to guide 2 or 3 of the printed washers over the whole, and then tamp down with the spacer. It's important than the washers are against the bracket, and not the heated build plate. ![Adding washers](https://user-images.githubusercontent.com/9039996/206359967-14d477f3-bb38-4bfb-88f8-149767de81f2.jpg)
-5. Reposition the build plate, and drive the screws in two other corners for support. Then insert the 3rd screw into the place with the washers until it butts up against the original upside down screw. Carefully remove the lower screw while simultaneously driving in the upper screw. With a bit of luck, it will find it's threads as the lower one falls out.
-6. Follow the instructions on setting the Z Axis above again. You'll most likely need to raise the Z value a little. For example, I went from -1.1 to -0.8. Repeat these steps as necessary, adding washers to low corners or removing them from high corners until all the squares in the leveling test print are uniform.
+3. Using a hex wrench, Loosen the 4 screws holding the plate on the frame. Be careful as there are spacers between the bed and frame, and you don't want to lose them. ![Removing the bed](https://user-images.githubusercontent.com/9039996/206359884-01ae5e39-62b1-40c4-b749-33efe8dd46c9.jpg)
+4. In the low corner, completely remove the screw. Add a printed washer between the spacer and the bottom frame. It's important than the washers are against the bracket, and not the heated build plate. ![Adding washers](https://user-images.githubusercontent.com/9039996/206359967-14d477f3-bb38-4bfb-88f8-149767de81f2.jpg)
+    * First I tried to use the screw threaded from the bottom as an alignment pin. This helped a little, but was still a little wonky.
+    * Second, I used toothpicks. It was a little easier, but still difficult.
+    * Finally I just positioned each a single washer at a time with tweezers, and that was pretty easy.
+5. Return the missing screw, Tighten all screws.
+6. Follow the instructions on setting the Z Axis above again. You'll most likely need to raise the Z value a little.  Repeat these steps as necessary, adding washers to low corners or removing them from high corners until all the squares in the leveling test print are uniform.
 ![Much Better](https://user-images.githubusercontent.com/9039996/206363021-dc3d16cd-194c-412f-bc16-558ed891d8a8.jpg)
+![After 4 passes](https://user-images.githubusercontent.com/9039996/206871271-870336fe-6b57-427f-8179-96cf1ae61b9e.jpg)
+
+My final settings:
+| 3 washers | 1 washer  | 
+| 5 washers | 2 washers |
+Z offset: -0.92
+
 
